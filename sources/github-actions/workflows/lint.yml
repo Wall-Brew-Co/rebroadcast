@@ -137,7 +137,7 @@ jobs:
       # https://github.com/DeLaGuardo/setup-clojure
       - name: Install Leiningen
         id: install-leiningen
-        uses: DeLaGuardo/setup-clojure@6d46099eae24853c33c0482f2bb54edf4f1a4c74 # 13.7.0
+        uses: DeLaGuardo/setup-clojure@904f30e4c15ed93873427f018aac3de830a2f04a # 13.8.0
         with:
           # renovate: datasource=github-releases depName=technomancy/leiningen
           lein: '2.12.0'
@@ -210,7 +210,7 @@ jobs:
       # https://github.com/DeLaGuardo/setup-clojure
       - name: Install Leiningen
         id: install-leiningen
-        uses: DeLaGuardo/setup-clojure@6d46099eae24853c33c0482f2bb54edf4f1a4c74 # 13.7.0
+        uses: DeLaGuardo/setup-clojure@904f30e4c15ed93873427f018aac3de830a2f04a # 13.8.0
         with:
           # renovate: datasource=github-releases depName=technomancy/leiningen
           lein: '2.12.0'

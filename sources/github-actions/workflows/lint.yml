@@ -42,7 +42,7 @@ jobs:
       # https://github.com/reviewdog/action-misspell
       - name: Check Spelling
         id: spell-check
-        uses: reviewdog/action-misspell@ebdfc4655a67997a255a63b9e4b71abf32c98e6b # v1
+        uses: reviewdog/action-misspell@e7d3587f2dc1c4648266ac00a4ab7142273e8300 # v1
         with:
           github_token: ${{ secrets.WALL_BREW_BOT_PAT }}
           locale: "US"
